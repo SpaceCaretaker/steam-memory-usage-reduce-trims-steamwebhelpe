@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://spacecaretaker.github.io/steam-memory-usage-reduce-trims-steamwebhelpe/sitemap.xml
